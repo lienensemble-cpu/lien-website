@@ -171,6 +171,13 @@
     .job-card-header { flex-direction:column; align-items:flex-start; gap:12px; }
     .message-box { padding:32px 24px; }
   }
+
+.perk-box { display:grid; grid-template-columns:1.1fr 1fr; gap:40px; align-items:center; margin-top:48px; background:var(--white); border:1px solid var(--gray-light); padding:32px; }
+.perk-box img { width:100%; height:auto; display:block; }
+.perk-text h3 { font-family:'Noto Serif JP',serif; font-size:18px; font-weight:300; letter-spacing:0.08em; line-height:1.7; margin-bottom:14px; color:var(--black); }
+.perk-text p { font-size:14px; line-height:2.1; color:#555; letter-spacing:0.05em; }
+.perk-text .perk-note { font-size:11px; color:var(--gray); margin-top:10px; line-height:1.8; }
+@media (max-width:768px) { .perk-box { grid-template-columns:1fr; padding:20px; gap:20px; } }
 </style>
 </head>
 <body>
@@ -188,6 +195,7 @@
     <li><a href="flow.html">ご利用の流れ</a></li>
     <li><a href="blog.html">ブログ</a></li>
     <li><a href="recruit.html">採用情報</a></li>
+    <li><a href="cocon.html">こども食堂</a></li>
     <li><a href="docs-download.html">資料</a></li>
     <li><a href="contact.html" class="nav-contact">お問い合わせ</a></li>
   </ul>
@@ -200,6 +208,7 @@
       <li><a href="flow.html" onclick="toggleMenu()">ご利用の流れ</a></li>
       <li><a href="blog.html" onclick="toggleMenu()">ブログ</a></li>
       <li><a href="recruit.html" onclick="toggleMenu()">採用情報</a></li>
+      <li><a href="cocon.html" onclick="toggleMenu()">こども食堂</a></li>
       <li><a href="docs-download.html" onclick="toggleMenu()">資料</a></li>
       <li><a href="contact.html" onclick="toggleMenu()">お問い合わせ</a></li>
     </ul>
@@ -279,8 +288,8 @@
         <span class="welfare-name">子育て・介護両立支援制度</span>
       </div>
       <div class="welfare-item" data-reveal>
-        <span class="welfare-icon">🏖️</span>
-        <span class="welfare-name">リゾートワークス</span>
+        <span class="welfare-icon">🎁</span>
+        <span class="welfare-name">福利厚生サービス「Perk」</span>
       </div>
       <div class="welfare-item" data-reveal>
         <span class="welfare-icon">📱</span>
@@ -289,6 +298,14 @@
       <div class="welfare-item" data-reveal>
         <span class="welfare-icon">📚</span>
         <span class="welfare-name">研修・スキルアップ支援</span>
+      </div>
+    </div>
+    <div class="perk-box" data-reveal>
+      <img src="images/perk-banner.jpg" alt="福利厚生サービス Perk（パーク）。普段遣いできるお得なサービスが充実。導入中。" width="960" height="538" loading="lazy">
+      <div class="perk-text">
+        <h3>福利厚生サービス「Perk（パーク）」を導入しています</h3>
+        <p>毎月、全スタッフにポイントが自動で付与され、コンビニやカフェ、映画などの券に交換できます。映画・ジム・旅行・飲食・スキルアップなど、毎日の暮らしに役立つ割引優待もご利用いただけます。</p>
+        <p class="perk-note">※ サービスの内容は変更になる場合があります。</p>
       </div>
     </div>
   </div>
@@ -388,6 +405,7 @@
       <li><a href="flow.html">ご利用の流れ</a></li>
       <li><a href="blog.html">ブログ</a></li>
       <li><a href="recruit.html">採用情報</a></li>
+      <li><a href="cocon.html">こども食堂</a></li>
       <li><a href="contact.html">お問い合わせ</a></li>
     </ul>
   </div>

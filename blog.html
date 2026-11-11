@@ -212,6 +212,7 @@
     <li><a href="flow.html">ご利用の流れ</a></li>
     <li><a href="blog.html">ブログ</a></li>
     <li><a href="recruit.html">採用情報</a></li>
+    <li><a href="cocon.html">こども食堂</a></li>
     <li><a href="docs-download.html">資料</a></li>
     <li><a href="contact.html" class="nav-contact">お問い合わせ</a></li>
   </ul>
@@ -224,6 +225,7 @@
       <li><a href="flow.html" onclick="toggleMenu()">ご利用の流れ</a></li>
       <li><a href="blog.html" onclick="toggleMenu()">ブログ</a></li>
       <li><a href="recruit.html" onclick="toggleMenu()">採用情報</a></li>
+      <li><a href="cocon.html" onclick="toggleMenu()">こども食堂</a></li>
       <li><a href="docs-download.html" onclick="toggleMenu()">資料</a></li>
       <li><a href="contact.html" onclick="toggleMenu()">お問い合わせ</a></li>
     </ul>
@@ -243,7 +245,7 @@
   <div class="section-inner">
 
     <!-- 注目記事 -->
-    <a href="blog-001.html" class="blog-featured" data-reveal>
+    <a href="blog-004.html" class="blog-featured" data-reveal>
       <div class="blog-featured-thumb">
         <span class="blog-featured-thumb-text">縁</span>
       </div>
@@ -251,7 +253,7 @@
         <span class="blog-featured-label">注目記事</span>
         <h2 class="blog-featured-title">誰かが決めた「枠」を外して。あなたの「楽しい」を、ここからともに。</h2>
         <p class="blog-featured-excerpt">世の中はどんどん便利になり、指先一つで何でも手に入るようになりました。けれど、そんな便利な日々の影で、ふとした瞬間に「なんだか心が寂しい」と感じることはありませんか？</p>
-        <span class="blog-featured-date">2025.01.01</span>
+        <span class="blog-featured-date">2026.11.11</span>
         <span class="blog-featured-link">続きを読む</span>
       </div>
     </a>
@@ -265,11 +267,69 @@
       <button class="blog-cat-btn">スタッフの声</button>
     </div>
 
-    <!-- 記事一覧（準備中メッセージ） -->
-    <div class="blog-coming" data-reveal>
+    <!-- 記事一覧 -->
+    <div class="blog-grid" id="blogGrid">
+      <a href="blog-001.html" class="blog-card" data-cat="スタッフの声" data-reveal>
+        <div class="blog-card-thumb"><span class="blog-card-thumb-text">始</span></div>
+        <div class="blog-card-body">
+          <span class="blog-card-cat">創業奮闘記</span>
+          <h3 class="blog-card-title">私たちの旅が始まった日 — 定款づくりと「想い」の形</h3>
+          <span class="blog-card-date">2026.05.23</span>
+          <p class="blog-card-excerpt">定款づくりの深夜、妻の溢れるアイデアと、私たちの理念が生まれた夜のお話です。</p>
+        </div>
+      </a>
+      <a href="blog-002.html" class="blog-card" data-cat="スタッフの声" data-reveal>
+        <div class="blog-card-thumb"><span class="blog-card-thumb-text">笑</span></div>
+        <div class="blog-card-body">
+          <span class="blog-card-cat">スタッフの声</span>
+          <h3 class="blog-card-title">誇りと真心が紡いだ「最期の笑顔」――1ヶ月強の記憶、その先に。</h3>
+          <span class="blog-card-date">2026.11.11</span>
+          <p class="blog-card-excerpt">介護業界で20年。今も目を閉じると鮮明に蘇る、あるご家族と過ごした「1ヶ月強」の記録です。</p>
+        </div>
+      </a>
+      <a href="blog-003.html" class="blog-card" data-cat="介護のこと" data-reveal>
+        <div class="blog-card-thumb"><span class="blog-card-thumb-text">具</span></div>
+        <div class="blog-card-body">
+          <span class="blog-card-cat">介護のこと</span>
+          <h3 class="blog-card-title">福祉用具は「魔法の道具」じゃない。けれど、あなたの「やりたい」を支える相棒です。</h3>
+          <span class="blog-card-date">2026.11.11</span>
+          <p class="blog-card-excerpt">「道具に頼るのはまだ早い」。そんな声に、福祉用具専門相談員として10年向き合ってきた私が思うこと。</p>
+        </div>
+      </a>
+      <a href="blog-005.html" class="blog-card" data-cat="地域・つながり" data-reveal>
+        <div class="blog-card-thumb"><span class="blog-card-thumb-text">奏</span></div>
+        <div class="blog-card-body">
+          <span class="blog-card-cat">地域・つながり</span>
+          <h3 class="blog-card-title">介護の事業所が「こども食堂」や「リユース」を始める理由。</h3>
+          <span class="blog-card-date">2026.11.11</span>
+          <p class="blog-card-excerpt">ケアマネジャーの事業所が、なぜ「こども食堂」や「リユース」を大切にするのか。その理由をお伝えします。</p>
+        </div>
+      </a>
+      <a href="blog-006.html" class="blog-card" data-cat="スタッフの声" data-reveal>
+        <div class="blog-card-thumb"><span class="blog-card-thumb-text">帰</span></div>
+        <div class="blog-card-body">
+          <span class="blog-card-cat">スタッフの声</span>
+          <h3 class="blog-card-title">「おかえり」の一言が教えてくれた、仕事よりも大切な「心の居場所」</h3>
+          <span class="blog-card-date">2026.11.11</span>
+          <p class="blog-card-excerpt">「忙」は心を亡くすと書く。息子の「おかえり」の一言が気づかせてくれた、大切なこと。</p>
+        </div>
+      </a>
+      <a href="blog-007.html" class="blog-card" data-cat="地域・つながり" data-reveal>
+        <div class="blog-card-thumb"><span class="blog-card-thumb-text">居</span></div>
+        <div class="blog-card-body">
+          <span class="blog-card-cat">地域・つながり</span>
+          <h3 class="blog-card-title">学校でも家でもない、あなたの「第3の居場所」。こども食堂に込める願い</h3>
+          <span class="blog-card-date">2026.11.11</span>
+          <p class="blog-card-excerpt">学校でも家でもない、第3の居場所。こども食堂に込める、3つの願いについて。</p>
+        </div>
+      </a>
+    </div>
+
+<!-- 該当記事なし -->
+    <div class="blog-coming" id="blogEmpty" style="display:none;">
       <span class="blog-coming-icon">✍️</span>
-      <h3>記事を準備中です</h3>
-      <p>介護のこと、ケアマネのこと、地域のことなど<br>少しずつ発信していきます。お楽しみに。</p>
+      <h3>このカテゴリの記事は準備中です</h3>
+      <p>少しずつ発信していきます。お楽しみに。</p>
     </div>
 
   </div>
@@ -296,6 +356,7 @@
       <li><a href="flow.html">ご利用の流れ</a></li>
       <li><a href="blog.html">ブログ</a></li>
       <li><a href="recruit.html">採用情報</a></li>
+      <li><a href="cocon.html">こども食堂</a></li>
       <li><a href="contact.html">お問い合わせ</a></li>
     </ul>
   </div>
@@ -334,10 +395,20 @@
   }
 
   // カテゴリフィルター
+  const blogCards = document.querySelectorAll('.blog-card');
+  const blogEmpty = document.getElementById('blogEmpty');
   document.querySelectorAll('.blog-cat-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       document.querySelectorAll('.blog-cat-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
+      const cat = btn.textContent.trim();
+      let shown = 0;
+      blogCards.forEach(card => {
+        const ok = cat === 'すべて' || card.dataset.cat === cat;
+        card.style.display = ok ? '' : 'none';
+        if (ok) shown++;
+      });
+      blogEmpty.style.display = shown === 0 ? '' : 'none';
     });
   });
 </script>
